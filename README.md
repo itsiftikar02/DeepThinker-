@@ -4,7 +4,7 @@
 
 ## 👨‍💻 Team Members  
 - **Iftikar Hussain** (2312040)
-- 
+
 ## 🎯 Problem Statement 3  
 **Objective:** Enhance OCT B-scans for improved diagnostic reliability while ensuring structural integrity, generating high-resolution images, and classifying 3D OCT volumes into distinct categories.  
 
